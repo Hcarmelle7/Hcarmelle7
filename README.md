@@ -1,50 +1,28 @@
-## Hi there,  Je suis Étudiante Ingénieure en Informatique & Développeuse Web et Mobile
+# Bonjour, je suis Carmelle Rose Helle
 
-Mon objectif ? Comprendre la machine pour mieux construire le web.
+Je suis étudiante en quatrième année d’ingénierie informatique à l’ESIEA. Ma formation en génie électrique et informatique industrielle à l’IUT de Douala m’a donné le goût du travail à la frontière entre le matériel et le logiciel, du pilotage d’un microcontrôleur à la conception d’une application.
 
-Je ne me contente pas d'utiliser des frameworks ; j'aime comprendre ce qui se passe sous le capot.
+**Je recherche un stage de cinq mois à partir d’avril 2027 en systèmes embarqués ou en ingénierie logicielle.**
 
-J'ai une obsession : créer des applications qui sont rapides, scalables et agréables à utiliser.
+## Mes projets
 
-#### 🛠️ Ma Boîte à Outils
-| Niveau | Technologies |
-| :--- | :--- |
-| **Haut Niveau (Web/Mobile)** | **React, Next.js, Flutter**, PHP (Laravel/Symfony), Node.js |
-| **Bas Niveau (Système)** | **C, C++, Java**, Algorithmique, Gestion Mémoire |
-| **Scripting & Data** | **Python**, SQL, Automates |
+- **[Smart Energy Guardian](https://github.com/Hcarmelle7/SEG)** · Système embarqué de suivi de la consommation électrique. J’ai travaillé sur le micrologiciel en C sur STM32 et sur la conception de la carte électronique avec KiCad.
+- **Esieabot** · Projet de robotique à l’ESIEA. J’ai développé un serveur Python avec FastMCP pour relier un modèle de langage à un robot physique.
+- **[Learnify](https://github.com/Hcarmelle7/Learnify)** · Application de révision en cours de développement. Je travaille sur l’interface Flutter, l’[API](https://github.com/Hcarmelle7/LearnifyBackend) et la génération de quiz.
+- **[Music Player](https://github.com/Hcarmelle7/Music-Player)** · Application de bureau en C et GTK 4 réalisée en binôme pour organiser et écouter une bibliothèque musicale locale.
 
-#### 🔭 Ma Philosophie
-J'aime le **Clean Code**, les architectures modulaires (MVC, Clean Arch) et l'optimisation. Qu'il s'agisse de gérer le routage complexe d'une SPA Angular ou l'allocation mémoire en C++, je vise l'efficacité.
+## Mon expérience
 
-🌱 *Actuellement : Je pousse mes limites en C++ tout en peaufinant mes skills en Architecture Web.
+- **YEPADO** · Développement d’interfaces Next.js à partir de maquettes Figma et intégration d’API REST.
+- **VISION PLUS** · Stage en électricité et automatisme, avec des interventions sur des installations électriques et des systèmes de motorisation de portails.
+- **CINAF TV** · Développement d’une chaîne de traitement vidéo avec Python, Flask et FFmpeg, refonte du serveur applicatif avec Symfony et migration vers PostgreSQL.
 
-⚡ **Loisir Off-screen :** Pâtissière amateur (spécialiste des cupcakes ! 🧁).
-<!--
-#### 📈 Mes Stats GitHub
-![Tes Stats GitHub](https://github-readme-stats.vercel.app/api?username=Hcarmelle7&show_icons=true&theme=radical)
-*(Remplace TON_USER_ICI par ton pseudo)*
-[LinkedIn](www.linkedin.com/in/carmelle-helle) • [Portfolio] • [Email](carmellerosy@icloud.com)
--->
-#### 💬 Parlons-en !
+## Mes outils
 
-Je suis toujours partante pour discuter d'architecture logicielle, de la complexité des automates finis, ou d'électronique.
+- **Systèmes embarqués et électronique** · C, C++, STM32, KiCad, I²C, SPI, UART et PWM.
+- **Développement logiciel** · Python, Flask, Symfony, Node.js, PostgreSQL, TypeScript, React, Next.js et Flutter.
+- **Intégration continue et qualité** · Git, GitLab CI/CD, Docker et tests automatisés.
 
-📫 **Me joindre :** 
+Je m’intéresse à la sécurité matérielle, aux objets connectés et à la veille technique. En dehors de l’informatique, j’aime le dessin, l’illustration numérique et la pâtisserie.
 
-
-[LinkedIn](www.linkedin.com/in/carmelle-helle) • [Email](carmellerosy@icloud.com)
- 
-<!--
-**Hcarmelle7/Hcarmelle7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://carmelledev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/carmelle-helle) · [Courriel](mailto:carmellerosy@icloud.com)
