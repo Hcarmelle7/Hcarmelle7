@@ -1,28 +1,37 @@
-# Bonjour, je suis Carmelle Rose Helle
+# Carmelle Rose Helle
 
-Je suis étudiante en quatrième année d’ingénierie informatique à l’ESIEA. Ma formation en génie électrique et informatique industrielle à l’IUT de Douala m’a donné le goût du travail à la frontière entre le matériel et le logiciel, du pilotage d’un microcontrôleur à la conception d’une application.
+**Du circuit imprimé à l’interface, j’aime comprendre comment les choses prennent vie.**
 
-**Je recherche un stage de cinq mois à partir d’avril 2027 en systèmes embarqués ou en ingénierie logicielle.**
+À Douala, j’ai appris le génie électrique et l’automatisme. À l’ESIEA, où je suis en quatrième année, je retrouve les mêmes questions côté logiciel : que se passe-t-il entre le signal qui entre, le code qui décide et ce que la personne voit à l’écran ? C’est ce fil qui relie mes projets, même quand je passe d’un STM32 à Flutter.
 
-## Mes projets
+[Mon portfolio](https://carmelledev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/carmelle-helle) · [M’écrire](mailto:carmellerosy@icloud.com)
 
-- **[Smart Energy Guardian](https://github.com/Hcarmelle7/SEG)** · Système embarqué de suivi de la consommation électrique. J’ai travaillé sur le micrologiciel en C sur STM32 et sur la conception de la carte électronique avec KiCad.
-- **Esieabot** · Projet de robotique à l’ESIEA. J’ai développé un serveur Python avec FastMCP pour relier un modèle de langage à un robot physique.
-- **[Learnify](https://github.com/Hcarmelle7/Learnify)** · Application de révision en cours de développement. Je travaille sur l’interface Flutter, l’[API](https://github.com/Hcarmelle7/LearnifyBackend) et la génération de quiz.
-- **[Music Player](https://github.com/Hcarmelle7/Music-Player)** · Application de bureau en C et GTK 4 réalisée en binôme pour organiser et écouter une bibliothèque musicale locale.
+---
 
-## Mon expérience
+## De la carte à l’écran
 
-- **YEPADO** · Développement d’interfaces Next.js à partir de maquettes Figma et intégration d’API REST.
-- **VISION PLUS** · Stage en électricité et automatisme, avec des interventions sur des installations électriques et des systèmes de motorisation de portails.
-- **CINAF TV** · Développement d’une chaîne de traitement vidéo avec Python, Flask et FFmpeg, refonte du serveur applicatif avec Symfony et migration vers PostgreSQL.
+**⚡ [Smart Energy Guardian](https://github.com/Hcarmelle7/SEG) · Mesurer ce qu’on consomme**  
+Comment savoir quand une installation approche de sa limite ? J’ai travaillé sur le micrologiciel en C d’un STM32 qui suit la consommation et sur le circuit imprimé dans KiCad. Ce que j’aime dans ce projet, c’est pouvoir suivre le signal du circuit jusqu’à la décision prise par le code.
 
-## Mes outils
+**🤖 Esieabot · Faire bouger un robot avec une consigne**  
+À l’ESIEA, j’ai développé une passerelle en Python avec FastMCP pour relier un modèle de langage à un robot physique. Ici, une phrase peut se traduire par un mouvement.
 
-- **Systèmes embarqués et électronique** · C, C++, STM32, KiCad, I²C, SPI, UART et PWM.
-- **Développement logiciel** · Python, Flask, Symfony, Node.js, PostgreSQL, TypeScript, React, Next.js et Flutter.
-- **Intégration continue et qualité** · Git, GitLab CI/CD, Docker et tests automatisés.
+**🎓 [Learnify](https://github.com/Hcarmelle7/Learnify) · S’entraîner en révisant**  
+Je développe une application de révision qui combine quiz et séances de concentration. J’y travaille autant sur l’expérience dans l’application Flutter que sur ce qui l’alimente côté [API](https://github.com/Hcarmelle7/LearnifyBackend).
 
-Je m’intéresse à la sécurité matérielle, aux objets connectés et à la veille technique. En dehors de l’informatique, j’aime le dessin, l’illustration numérique et la pâtisserie.
+**🎵 [Music Player](https://github.com/Hcarmelle7/Music-Player) · Retrouver ses morceaux**  
+Un projet en binôme, en C et GTK 4, pour importer sa bibliothèque locale, créer des listes de lecture et écouter ses morceaux depuis le même écran.
 
-[Portfolio](https://carmelledev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/carmelle-helle) · [Courriel](mailto:carmellerosy@icloud.com)
+## Ce que j’ai appris sur le terrain
+
+J’ai travaillé sur des installations électriques et la motorisation de portails chez **Vision Plus**, sur le traitement vidéo avec Python et FFmpeg et une migration vers PostgreSQL chez **CINAF TV**, puis sur des interfaces Next.js à partir de maquettes Figma chez **YEPADO**.
+
+**Dans ma boîte à outils** · C, C++, STM32 et KiCad pour l’embarqué. Python, Symfony, Node.js et PostgreSQL côté serveur. Next.js et Flutter pour les interfaces.
+
+## Quand je quitte le clavier
+
+Je dessine, je fais de l’illustration numérique et je pâtisse. J’ai un faible pour les cupcakes. Côté technique, je garde un œil sur les objets connectés et la sécurité matérielle.
+
+---
+
+**Je recherche un stage de cinq mois à partir d’avril 2027, en systèmes embarqués ou en ingénierie logicielle.**
